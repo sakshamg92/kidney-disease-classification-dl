@@ -1,0 +1,37 @@
+
+# Deep Learning - Native Windows GPU
+tensorflow==2.10.0
+numpy==1.23.5
+protobuf==3.19.6
+
+# Data Processing
+pandas
+scipy
+
+# Experiment Tracking and Data Version Control
+mlflow==2.2.2
+dvc
+
+# Visualization
+matplotlib
+seaborn
+
+# Utilities
+python-box==6.0.2
+PyYAML
+tqdm
+ensure==1.0.2
+joblib
+types-PyYAML
+gdown
+
+# Web Development
+Flask
+Flask-Cors
+
+# Jupyter Notebook
+notebook
+ipykernel
+
+# Local Project Package
+-e .
